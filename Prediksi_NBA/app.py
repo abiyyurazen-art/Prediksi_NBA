@@ -15,9 +15,12 @@ st.set_page_config(
     layout="wide"
 )
 
-HISTORY_FILE = "riwayat_prediksi_nba.json"
-MODEL_FILE = "model_prediksi_nba.pkl"
+from pathlib import Path
 
+BASE_DIR = Path(__file__).resolve().parent
+
+HISTORY_FILE = BASE_DIR / "riwayat_prediksi_nba.json"
+MODEL_FILE = BASE_DIR / "model_prediksi_nba.pkl"
 
 # ==========================================
 # 2. FUNGSI MODEL DAN RIWAYAT
